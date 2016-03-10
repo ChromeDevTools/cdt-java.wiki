@@ -21,7 +21,7 @@ Connect
 
 In Eclipse create a new debug configuration (under `Run | Debug Configurations...`) (you might need to switch to the Debug perspective first). Several configuration types are supported for different protocols.
 
-![](./el036-debug-configurations-remote.svg)
+![image](https://cloud.githubusercontent.com/assets/39191/13662405/07f824f0-e64f-11e5-9d3c-56b219255d8d.png)
 
 (Note that failing to see these configuration types is very likely a sign of incorrect Java VM version).
 
